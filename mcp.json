@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "aikido": {
-      "command": "npx",
+      "command": "cmd",
       "args": ["/c", "npx", "-y", "@aikidosec/mcp"]
     }
   }
